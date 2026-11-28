@@ -3,8 +3,8 @@
 A responsive, database-driven full-stack web application where students can report lost or found items, search and filter listings, submit claims, and track recovery requests. Built for **Web Technology and Internet Programming – Individual Project (Sai University, 2026–27)**.
 
 - **Live app:** `<paste your Render URL here>`
-- **GitHub:** `<paste your repository URL here>`
-- **Author:** `<your name, roll number>`
+- **GitHub:** https://github.com/haneethkoneru-dev/campus-lost-found
+- **Author:** Haneeth Koneru (Roll No. 250200540, Section 3)
 
 ## Features
 
