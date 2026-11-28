@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard · Campus Lost & Found</title>
+  <meta name="description" content="Administer listings, claims and view statistics.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔎%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <div class="container section">
+      <h1>Admin dashboard</h1>
+      <div id="stats" class="stats"></div>
+      <div id="charts" class="charts" style="margin-bottom:1.5rem"></div>
+      <div class="tabs" role="tablist" aria-label="Admin sections">
+        <button class="tab" role="tab" data-tab="items" aria-selected="true">Listings</button>
+        <button class="tab" role="tab" data-tab="claims" aria-selected="false">Claims</button>
+        <button class="tab" role="tab" data-tab="users" aria-selected="false">Users</button>
+      </div>
+      <div id="panel" role="tabpanel"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>
