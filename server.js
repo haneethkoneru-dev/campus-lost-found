@@ -49,11 +49,11 @@ app.use('/api', notFound); // unknown /api/* routes -> JSON 404
 
 // ---------- Frontend (static files) ----------
 app.use(express.static(path.join(__dirname, 'public')));
-app.use((req, res) => res.status(404).sendFile(path.join(__dirname, 'public', 'index.html')));
+app.get('*', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
 
 app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
 connectDB()
-  .then(() => app.listen(PORT, () => console.log(`Campus Lost & Found running at http://localhost:${PORT}`)))
+  .then(() => app.listen(PORT, '0.0.0.0', () => console.log(`Campus Lost & Found running on 0.0.0.0:${PORT}`)))
   .catch((err) => { console.error('Startup failed:', err.message); process.exit(1); });
