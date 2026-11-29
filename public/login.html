@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in · Campus Lost & Found</title>
+  <meta name="description" content="Log in to your account.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔎%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <div class="container section">
+      <form id="login-form" class="form-card form-narrow" novalidate>
+        <h1>Log in</h1>
+        <div id="form-alert" class="form-alert" role="alert" hidden></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><div class="field-error" data-error-for="email"></div></div>
+        <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required><div class="field-error" data-error-for="password"></div></div>
+        <button class="btn" type="submit" style="width:100%">Log in</button>
+        <p class="center small" style="margin-top:1rem">New here? <a href="/register.html">Create an account</a></p>
+      </form>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="/js/login.js"></script>
+</body>
+</html>

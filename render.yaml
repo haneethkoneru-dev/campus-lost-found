@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: campus-lost-found-saiu
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: ADMIN_EMAIL
+        value: admin@saiuniversity.edu
+      - key: ADMIN_PASSWORD
+        value: Admin@12345
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false

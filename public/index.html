@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Lost & Found Portal</title>
+  <meta name="description" content="Report, search and claim lost and found items on campus.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔎%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="container">
+        <h1 id="hero-h">Lost something on campus? Let's find it.</h1>
+        <p>Report lost or found items, search listings from fellow students, and claim what's yours — all in one place.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="/report.html?type=lost">I lost something</a>
+          <a class="btn btn-outline" style="color:#fff;border-color:#fff" href="/report.html?type=found">I found something</a>
+        </div>
+        <form id="home-search" class="search-bar" role="search" aria-label="Search items">
+          <div><input id="home-q" type="search" aria-label="Keyword" placeholder="Search e.g. wallet, laptop bag, keys…" maxlength="80"></div>
+          <div><select id="home-type" aria-label="Type"><option value="">Lost &amp; found</option><option value="lost">Lost</option><option value="found">Found</option></select></div>
+          <button class="btn btn-accent" type="submit">Search</button>
+        </form>
+        <div class="hero-stats" aria-label="Portal statistics">
+          <div><strong id="stat-open">–</strong><span>Open listings</span></div>
+          <div><strong id="stat-resolved">–</strong><span>Items recovered</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section container" aria-labelledby="recent-h">
+      <div class="row" style="justify-content:space-between;margin-bottom:1rem">
+        <h2 id="recent-h" style="margin:0">Recently reported</h2>
+        <a href="/items.html">View all →</a>
+      </div>
+      <div id="recent" class="grid" aria-live="polite"></div>
+    </section>
+    <section class="section container" aria-labelledby="how-h">
+      <h2 id="how-h">How it works</h2>
+      <div class="grid">
+        <div class="panel"><h3>1 · Report</h3><p class="muted">Post what you lost or found with a photo, location and date.</p></div>
+        <div class="panel"><h3>2 · Search</h3><p class="muted">Filter by keyword, category, building or type to spot a match.</p></div>
+        <div class="panel"><h3>3 · Claim</h3><p class="muted">Submit a claim with proof. The owner approves or rejects it.</p></div>
+        <div class="panel"><h3>4 · Recover</h3><p class="muted">Collect your item and the listing is marked resolved.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>
